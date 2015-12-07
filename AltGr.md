@@ -1,6 +1,6 @@
 La couche AltGr est faite pour être entièrement configurable. N’hésitez pas à l’adapter à vos besoins, elle est faite pour ça ! Et partagez votre disposition ici — ça peut en inspirer d’autres…
 
-## Par défaut (0.5)
+## Par défaut (v0.5)
 ```
 ┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┲━━━━━━━━━━┓
 │   ~ │     │     │     │     │     │     │     │     │     │     │     │     ┃          ┃
@@ -19,6 +19,7 @@ La couche AltGr est faite pour être entièrement configurable. N’hésitez pas
 ┃ Ctrl  ┃ super ┃ Alt   ┃ ␣                              ┃ AltGr ┃ super ┃ menu  ┃ Ctrl  ┃
 ┗━━━━━━━┻━━━━━━━┻━━━━━━━┹────────────────────────────────┺━━━━━━━┻━━━━━━━┻━━━━━━━┻━━━━━━━┛
 ```
-* {[]} sur la rangée de base ;
+* `{[]}` sur la rangée de base ;
+* quelques caractères de prog en AltGr + main gauche, à affiner ;
 * pavé numérique en AltGr + main droite, essentiellement pour OSX ;
 * accents morts en AltGr+`<TLDE>` et AltGr+`'"`.
