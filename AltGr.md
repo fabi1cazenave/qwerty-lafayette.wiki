@@ -49,5 +49,5 @@ Avantages :
 
 Inconvénients :
 * `!==` moins confortable
-* `\` sous la main droite, pour enchaîner `\'` et `\"`
+* `\` sous la main droite
 
