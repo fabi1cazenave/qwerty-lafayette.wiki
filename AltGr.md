@@ -70,7 +70,7 @@ Inconvénients :
 ┃ Ctrl  ┃ super ┃ Alt   ┃                           Esc. ┃ AltGr ┃ super ┃ menu  ┃ Ctrl  ┃
 ┗━━━━━━━┻━━━━━━━┻━━━━━━━┹────────────────────────────────┺━━━━━━━┻━━━━━━━┻━━━━━━━┻━━━━━━━┛
 ```
-C'est la ligne du bas (zxcvb) qui diffère de la version de base. Elle vise principalement tapoter du JavaScript sous vim.
+C'est la ligne du bas (zxcvb) qui diffère de la version de base. Elle vise principalement à tapoter du JavaScript sous vim.
 
 - les strings (simples `'` ou doubles `"`) sont plus faciles à atteindre qu'avec le petit doigt droit, surtout pour du JSON qui impose les doubles quotes partout.
 - le couple `^` (non mort) et `$` permettent de naviguer en début et fin de ligne. Aussi utiles pour les regexs.
