@@ -51,3 +51,27 @@ Inconvénients :
 * `!==` moins confortable
 * `\` sous la main droite
 
+## Delapouite
+```
+┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┲━━━━━━━━━━┓
+│   ~ │     │     │     │     │     │     │     │     │     │     │     │     ┃          ┃
+│   ` │   ! │   ( │   ) │   = │   ? │     │   7 │   8 │   9 │   / │     │     ┃ ⌫        ┃
+┢━━━━━┷━━┱──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┺━━┳━━━━━━━┫
+┃        ┃     │     │     │     │     │     │     │     │     │     │     │     ┃       ┃
+┃ ↹      ┃   - │   < │   > │   / │   \ │     │   4 │   5 │   6 │   * │     │     ┃       ┃
+┣━━━━━━━━┻┱────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┴┬────┺┓  ⏎   ┃
+┃         ┃     │     │     │     │     │     │     │     │     │     │   ˙ │     ┃      ┃
+┃ ⇬       ┃   { │   [ │   ] │   } │   | │     │   1 │   2 │   3 │   - │   ´ │     ┃      ┃
+┣━━━━━━┳━━┹──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┲━━┷━━━━━┻━━━━━━┫
+┃      ┃     │     │     │     │     │     │     │     │     │     │     ┃               ┃
+┃ ⇧    ┃     │   ' │   " │   ^ │   $ │   & │     │   0 │   , │   . │   + ┃ ⇧             ┃
+┣━━━━━━┻┳━━━━┷━━┳━━┷━━━━┱┴─────┴─────┴─────┴─────┴─────┴─┲━━━┷━━━┳━┷━━━━━╋━━━━━━━┳━━━━━━━┫
+┃       ┃       ┃       ┃                                ┃       ┃       ┃       ┃       ┃
+┃ Ctrl  ┃ super ┃ Alt   ┃                           Esc. ┃ AltGr ┃ super ┃ menu  ┃ Ctrl  ┃
+┗━━━━━━━┻━━━━━━━┻━━━━━━━┹────────────────────────────────┺━━━━━━━┻━━━━━━━┻━━━━━━━┻━━━━━━━┛
+```
+C'est la ligne du bas (zxcvb) qui diffère de la version de base. Elle vise principalement tapoter du JavaScript sous vim.
+
+- les strings (simples `'` ou doubles `"`) sont plus faciles à atteindre qu'avec le petit doigt droit, surtout pour du JSON qui impose les doubles quotes partout.
+- le couple `^` (non mort) et `$` permettent de naviguer en début et fin de ligne. Aussi utiles pour les regexs.
+- le `&` m'a toujours paru inaccessible, planqué sur `Shift + 7` alors qu'il est constamment utilisé dans les conditions pour faire un AND. Juste au dessus on retrouve son compère `|` pour faire un OR.
