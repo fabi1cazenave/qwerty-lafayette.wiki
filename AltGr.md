@@ -45,16 +45,17 @@ La couche AltGr est faite pour être entièrement configurable. N’hésitez pas
 ```
 Avantages :
 * `-` et `_` sont plus confortables (index au lieu de l’auriculaire)
-* `+=`, `-=`, `<!--`, `=>`, `('')`, `("")`, `\'`, `\"`, `~/` grandement facilités
+* `<=`, `>=`, `+=`, `-=`, `<!--`, `=>`, `('')`, `("")`, `\'`, `\"`, `~/` grandement facilités
 
 Inconvénients :
 * `!==` moins confortable
+* `</` et `/>` légèrement moins naturels (mais on s’y fait)
 * `\` sous la main droite
 
 ## Delapouite
 ```
 ┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┲━━━━━━━━━━┓
-│   ~ │     │     │     │     │     │     │     │     │     │     │     │     ┃          ┃
+│   ~ │     │   « │   » │     │     │     │     │     │     │     │     │     ┃          ┃
 │   ` │   ! │   ( │   ) │   = │   ? │     │   7 │   8 │   9 │   / │     │     ┃ ⌫        ┃
 ┢━━━━━┷━━┱──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┴──┬──┺━━┳━━━━━━━┫
 ┃        ┃     │     │     │     │     │     │     │     │     │     │     │     ┃       ┃
